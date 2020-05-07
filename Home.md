@@ -8,8 +8,9 @@ https://github.com/apbak44615/skill-check
 
 ## はじめかた
 
-主なやり方は[こちら](https://github.com/bayashi217/skill-check-kotlin/wiki/%E3%81%AF%E3%81%98%E3%82%81%E3%81%8B%E3%81%9F)
-を参照してください。
+以下を参照してください。
+
+https://github.com/apbak44615/skill-check/wiki/%E3%81%AF%E3%81%98%E3%82%81%E3%81%8B%E3%81%9F
 
 ## 診断方法等
 
